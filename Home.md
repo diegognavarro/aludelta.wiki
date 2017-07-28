@@ -8,7 +8,7 @@ La maquina está dibujada desde cero, pero utilicé como base para el calculo de
 
 ## Construcción
 
-En realidad cuando la armé no pensé que podría servirle a alguien para armar una maquina, dado que me pareció muy "custom" pero como me contactó un usuario (guxtabo) de RepRap Argentina con las ganas de armarse una, la idea es ir poniendo lo que vamos armando con él, para completar los procesos de mi construcción que fué un poco impulsiva y no está 100% documentada por si alguien quiere armarse una en el futuro.
+En realidad cuando la armé no pensé que podría servirle a alguien para armar una maquina, dado que me pareció muy "custom" pero como me contactó un usuario (guxtabo) de RepRap Argentina con las ganas de armarse una, la idea es ir poniendo lo que vamos armando con él, para completar los procesos de mi construcción que fué un poco impulsiva y no está 100% documentada.
 
 ### Materiales (preliminar, a completar)
 Los materiales se van a tomar para armar una máquina con un área de impresion de 250mm de diámetro y una altura variable a partir de 300mm. En mi caso yo tenía varillas lisas de un largo de 500mm ya cortadas, pero posiblemente lo ideal sea aprovechar un poco mejor los cortes de las lisas y los perfiles. 
