@@ -17,6 +17,7 @@ Adicionalmente se encuentra disponible el archivo de sketchup con casi la totali
 
 Listado de partes:
 
-ESQ_SUP_X3_NOSUP.stl (aprox 100gr esquinero y soporte motor, se imprime 3 veces)
+ESQ_SUP_X3_NOSUP.stl (aprox 100gr -  esquinero superior con soporte motor incluido) cantidad: 3
+
 
 
