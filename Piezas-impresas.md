@@ -2,7 +2,7 @@
 
 Todo está diseñado sobre sketchup (no siempre es la mejor opción) pero la versión make es gratuita y es lo que fui usando.
 
-Ya armé varias estructuras de máquinas con perfiles de aluminio cuadrados, a diferencia de los tipo vslot o tslot no tenemos un canal central que permite ajustar dimensiones sobre la marcha. Por lo que para esta estructura se trato de "alinear" todo con las piezas impresas (que fueron realizadas en PLA con un 35% de infill) y sujetadas a los perfiles con tornillos autoperforantes. Para evitar las pequeñas desviaciones que se generan al realizar el montaje (siempre al utilizar herramientas manuales algo se mueve aunque sea unos milimetros) los agujeros para los tornillos en las piezas impresas tienen una tolerancia grande y formas oblongas para permitir que antes de darle el ajuste final se midan bien las dimensiones lo mas exactas posibles.
+Ya armé varias estructuras de máquinas con perfiles de aluminio cuadrados, a diferencia de los tipo vslot o tslot no tenemos un canal central que permite ajustar dimensiones sobre la marcha. Por lo que para esta estructura se trato de "alinear" todo con las piezas impresas (que fueron realizadas en PLA con un 25% de infill 2 perímetros con un pico .5 ) y sujetadas a los perfiles con tornillos autoperforantes. Para evitar las pequeñas desviaciones que se generan al realizar el montaje (siempre al utilizar herramientas manuales algo se mueve aunque sea unos milimetros) los agujeros para los tornillos en las piezas impresas tienen una tolerancia grande y formas oblongas para permitir que antes de darle el ajuste final se midan bien las dimensiones lo mas exactas posibles.
 
 Nomenclarutra de las piezas:
 
@@ -13,4 +13,10 @@ ESQ_SUP_X3_NOSUP.stl
 esquinero superior cantidad x3 se imprime sin soportes
 
 Adicionalmente se encuentra disponible el archivo de sketchup con casi la totalidad de las piezas necesarias (las que no están ahi es porque figura el link de impresion) para que eventualmente se retoquen a las necesidades de cada uno
+
+
+Listado de partes:
+
+ESQ_SUP_X3_NOSUP.stl (aprox 100gr esquinero y soporte motor, se imprime 3 veces)
+
 
