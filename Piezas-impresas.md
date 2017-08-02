@@ -19,5 +19,7 @@ Listado de partes:
 
 ESQ_SUP_X3_NOSUP.stl (aprox 100gr -  esquinero superior con soporte motor incluido) cantidad: 3
 
+ESQ_INF_X3_NOSUP.stl (aprox 130gr -  esquinero inferior) cantidad: 3
+
 
 
