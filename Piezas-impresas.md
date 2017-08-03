@@ -28,3 +28,5 @@ ENDSTOP_X3_NOSUP.stl ( aprox 10 gramos - soporte para enstop tipo plaqueta ) can
 CARRO_X3_NOSUP.stl (aprox 25 gramos - Carro para LM10UU ) Cantidad : 3
 
 TENSOR_X3_NOSUP.stl (aprox 4 gramos - tensor de correa para ruleman 624) Cantidad: 3
+
+ARANDELA_X12_NOSUP.stl (aprox 1 gramo, todas las 12 - Arandela para corregir espacio en el effector y el carro) Cantidad: 12
