@@ -22,6 +22,7 @@ Los materiales se van a tomar para armar una máquina con un área de impresion 
 - 6 rodamientos lineales lm10uu
 - 12 rotulas tipo traxxas para varilla de 4mm (tranquilamente podrían reemplazarse por rotulas impresas o con imanes)
 - 4 motores Nema17 de 4kg de torque aprox
+- 3 enstop mecánicos tipo reprapdiscount (http://www.reprapdiscount.com/mechanics/17-set-mechanical-endstops-3-pieces.html) tranquilamente se podría usar otro tipo si se cambia la pieza de soporte que no requiere desarmar nada.
 - 6 varillas de 300mm para los brazos (yo use varillas de carbono de 6x4mm, que me permitio pegarle un pequeño pedazo de varilla de 4mm (o un tornillo cortado en mi caso) para unirlas con las rotulas y poder eventualmente ajustar un poco el largo ) pese a eso para ensamblarlas lo hice de a 1 con una guia para que todas queden iguales (MUY IMPORTANTE PARA SIMPLIFICAR CALIBRACION)
 - Tornillos tipo mecha (de los que se usan para perfiles de durlock) aprox 100u los que tienen 20mm de largo aprox.
 - Partes impresas 1GK APROX (ni bien imprima el proximo juego calculo el costo real)
