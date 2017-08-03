@@ -26,3 +26,5 @@ SVARILLAS_X3_NOSUP.stl (aprox 50 gramos - soporte para varillas y tensor correa)
 ENDSTOP_X3_NOSUP.stl ( aprox 10 gramos - soporte para enstop tipo plaqueta ) cantidad : 3
 
 CARRO_X3_NOSUP.stl (aprox 25 gramos - Carro para LM10UU ) Cantidad : 3
+
+TENSOR_X3_NOSUP.stl (aprox 4 gramos - tensor de correa para ruleman 624) Cantidad: 3
