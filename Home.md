@@ -37,6 +37,7 @@ Los materiales se van a tomar para armar una máquina con un área de impresion 
 - firmware a elección (en mi caso Repetier, el procedimiento de calibración lo voy a agregar con ese firmware)
 - Polea GT2 x3
 - Correa GT2 (el doble de las varillas lisas + 150mm)
+- 4 rulemanes 624
 
 Tornillería milimetrica, cables y accesorios varios (si puedo lo voy agregando paso a paso)
 
