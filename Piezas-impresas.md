@@ -32,4 +32,8 @@ TENSOR_X3_NOSUP.stl (aprox 4 gramos - tensor de correa para ruleman 624) Cantida
 ARANDELA_X12_NOSUP.stl (aprox 1 gramo, todas las 12 - Arandela para corregir espacio en el effector y el carro) Cantidad: 12
 
 EFFECTOR_KOSSEL_X1_NOSUP.stl (aprox 12gramos, effector (no es diseño mio) es uno alternativo de kossel) Cantidad : 1
+
+SOPORTE_CAMAA_X3_NOSUP.stl (aprox 10gramos, Soporte A de cama caliente de 25cm diametro) Cantidad : 3
+
+
  
