@@ -45,6 +45,12 @@ REJA2_X1_NOSUP.stl (aprox 25gramos, Reja protectora de electronica version con p
 
 REJA_X2_NOSUP.stl (aprox 25gramos, Reja protectora de electronica) Cantidad : 2
 
+POWER_X1_NOSUP.stl (aprox 40gramos, housing para conector de power y tecla encendido) Cantidad: 1
+
+BOWDEN_ADAPTADOR382_X1_NOSUP.stl (adaptador para conector bowden rosca 3/8"- Parte B - aprox 5 gr) Cantidad: 1	
+ 
+BOWDEN_ADAPTADOR38_X1_NOSUP.stl (adaptador para conector bowden rosca 3/8" - aprox 5 gr) Cantidad: 1
+
 
 
 
