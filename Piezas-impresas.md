@@ -35,5 +35,18 @@ EFFECTOR_KOSSEL_X1_NOSUP.stl (aprox 12gramos, effector (no es diseño mio) es un
 
 SOPORTE_CAMAA_X3_NOSUP.stl (aprox 10gramos, Soporte A de cama caliente de 25cm diametro) Cantidad : 3
 
+SOPORTE_MEGA_X1_NOSUP.stl (aprox 25gramos, Soporte Arduino Mega) Cantidad : 1
+
+SOPORTE_PSU_B_X1_NOSUP.stl (aprox 20gramos, Soporte A para PSU 12V30A) Cantidad : 1
+
+SOPORTE_PSU_A_X1_NOSUP.stl  (aprox 20gramos, Soporte A para PSU 12V30A) Cantidad : 1
+
+REJA2_X1_NOSUP.stl (aprox 25gramos, Reja protectora de electronica version con pasa cables para extrusor) Cantidad : 1
+
+REJA_X2_NOSUP.stl (aprox 25gramos, Reja protectora de electronica) Cantidad : 2
+
+
+
+
 
  
