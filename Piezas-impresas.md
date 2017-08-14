@@ -35,6 +35,8 @@ EFFECTOR_KOSSEL_X1_NOSUP.stl (aprox 12gramos, effector (no es diseño mio) es un
 
 SOPORTE_CAMAA_X3_NOSUP.stl (aprox 10gramos, Soporte A de cama caliente de 25cm diametro) Cantidad : 3
 
+SOPORTE_CAMAB_X3_NOSUP.stl (aprox 20gramos, Soporte A de cama caliente de 25cm diametro 50% infill) Cantidad : 3
+
 SOPORTE_MEGA_X1_NOSUP.stl (aprox 25gramos, Soporte Arduino Mega) Cantidad : 1
 
 SOPORTE_PSU_B_X1_NOSUP.stl (aprox 20gramos, Soporte A para PSU 12V30A) Cantidad : 1
@@ -51,8 +53,12 @@ BOWDEN_ADAPTADOR382_X1_NOSUP.stl (adaptador para conector bowden rosca 3/8"- Par
  
 BOWDEN_ADAPTADOR38_X1_NOSUP.stl (adaptador para conector bowden rosca 3/8" - aprox 5 gr) Cantidad: 1
 
+ARGENTO_A_SUP.stl (Soporte para argento, 5gr, con soportes) Cantidad 1
 
+ARGENTO_B_SUP.stl (Soporte para argento, 5gr, con soportes) Cantidad 1
 
+Piezas para bajar directamente:
 
+https://www.thingiverse.com/thing:2131351
 
  
