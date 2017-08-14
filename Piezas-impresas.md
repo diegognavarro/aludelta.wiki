@@ -61,4 +61,6 @@ Piezas para bajar directamente:
 
 https://www.thingiverse.com/thing:2131351
 
- 
+Extrusor (estoy usando este pero se puede poner cualquiera tipo bowden)
+
+https://www.thingiverse.com/thing:1098624
