@@ -35,7 +35,9 @@ EFFECTOR_KOSSEL_X1_NOSUP.stl (aprox 12gramos, effector (no es diseño mio) es un
 
 SOPORTE_CAMAA_X3_NOSUP.stl (aprox 10gramos, Soporte A de cama caliente de 25cm diametro) Cantidad : 3
 
-SOPORTE_CAMAB_X3_NOSUP.stl (aprox 20gramos, Soporte A de cama caliente de 25cm diametro 50% infill) Cantidad : 3
+SOPORTE_CAMAB_X3_NOSUP.stl (aprox 20gramos, Soporte A de cama caliente de 25cm diametro 50% infill) Cantidad : 3 (2 si se usa el soporte de Gustavo)
+
+Soporte-cama-caliente-modificadoX1.stl (Aprox 8 Gramos, Soporte alternativo para facilitar la salida de los cables soldados en la cama caliente. El archivo está adaptado por Gustavo Ramirez) Cantidad: 1
 
 SOPORTE_MEGA_X1_NOSUP.stl (aprox 25gramos, Soporte Arduino Mega) Cantidad : 1
 
