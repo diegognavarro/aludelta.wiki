@@ -66,3 +66,5 @@ https://www.thingiverse.com/thing:2131351
 Extrusor (estoy usando este pero se puede poner cualquiera tipo bowden)
 
 https://www.thingiverse.com/thing:1098624
+
+Luego de utilizar una con pilares de 1 mt de alto, agregué dos archivos de refuerzos opcionales para estabilizar un poco la estructura. Eventualmente se puede hacer algo similar en la parte supuerior.
